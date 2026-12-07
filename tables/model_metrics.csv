@@ -1,0 +1,3 @@
+setting,model,guidance,embedding,n_real,n_generated,excluded_prompt_seed_pairs,flagged_in_setting,fid,inception_score,inception_split_std,clip_cosine_mean,mean_within_prompt_clip_sd,n_prompts_with_multiple_seeds
+sd15_cfg7.5_last,sd15,7.5,last,100,298,2,1,235.00219007723763,13.790934562683105,1.6352779865264893,0.33310883954167364,0.01700113386454704,100
+sd14_cfg7.5_last,sd14,7.5,last,100,298,2,1,236.12242166143358,13.229499816894531,0.9807273149490356,0.3334606652955215,0.01645025561225409,100
