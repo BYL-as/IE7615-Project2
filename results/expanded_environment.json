@@ -1,0 +1,20 @@
+{
+  "device": "Tesla T4",
+  "cuda": "13.0",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "diffusers": "0.39.0",
+    "transformers": "4.57.6",
+    "torchmetrics": "1.9.0",
+    "torch-fidelity": "0.4.0",
+    "numpy": "2.4.6",
+    "Pillow": "11.3.0"
+  },
+  "revisions": {
+    "sd15": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "sd14": "133a221b8aa7292a167afc5127cb63fb5005638b",
+    "clip": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "batch_size_target": 6
+}
